@@ -77,6 +77,7 @@ header {
 }
 
 .nav-link.active::after {
+  content: "";
   position: absolute;
   left: 0;
   bottom: -4px;
@@ -335,7 +336,9 @@ img {
 
 .team-item {
   background-color: #ffffff;
-  box-shadow: 0px 1px 6px rgba(46, 47, 66, 0.08);
+  box-shadow: 0px 1px 6px rgba(46, 47, 66, 0.08),
+              0px 1px 1px rgba(46, 47, 66, 0.16),
+              0px 2px 1px rgba(46, 47, 66, 0.08);
   border-radius: 0px 0px 4px 4px;
   text-align: center;
 }
@@ -386,7 +389,7 @@ img {
 .portfolia-item {
   width: calc((100% - 48px) / 3);
   border-bottom: 1px solid #e7e9fc;
-  transition: box-shadow 250s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1);
   padding-right: 0;
 }
 
@@ -432,7 +435,6 @@ img {
 
 .portfolia-container {
   padding: 0px 15px;
-  border: 1px solid #e7e9fc;
   width: 1, 158px;
   margin: 0 auto;
 }
@@ -456,8 +458,9 @@ img {
 }
 
 .portfolia-item:hover {
-  box-shadow: 0px 1px 6px rgba(46, 47, 66, 0.08) 0px 1px 1px
-    rgba(46, 47, 66, 0.16) 0px 2px 1px rgba(46, 47, 66, 0.08);
+  box-shadow: 0px 1px 6px rgba(46, 47, 66, 0.08),
+              0px 1px 1px  rgba(46, 47, 66, 0.16),
+              0px 2px 1px rgba(46, 47, 66, 0.08);
 }
 
 .portfolia-card-content {
@@ -475,7 +478,7 @@ footer {
   padding: 0;
   align-items: baseline;
   display: flex;
-  gap: 70px;
+  gap: 120px;
 }
 
 .footer-logo {
